@@ -1,0 +1,13 @@
+POST http://localhost:8000/api/students HTTP/1.1
+Accept: application/json            
+
+Content-Type: application/json
+{
+  "name" :"durga",
+  "age":25,
+  "grade":"A",
+  "email" :"durga123@gmail.com"
+}
+
+
+

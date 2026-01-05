@@ -1,0 +1,17 @@
+POST http://localhost:5000/users
+
+Content-Type: application/json
+
+
+{
+    "name":"babu",
+    "email":"babu@gmail.com",
+    "age":"28"
+}
+
+
+
+
+
+
+

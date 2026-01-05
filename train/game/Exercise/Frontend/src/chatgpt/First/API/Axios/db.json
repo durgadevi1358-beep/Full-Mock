@@ -1,0 +1,19 @@
+{
+  "userTodo": [
+    {
+      "name": "Durga",
+      "like": "Learning",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "name": "Babu",
+      "like": "Traveling"
+    },
+    {
+      "id": "3",
+      "name": "Krithya",
+      "like": "Drawing"
+    }
+  ]
+}

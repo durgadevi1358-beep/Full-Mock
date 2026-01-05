@@ -1,0 +1,46 @@
+{
+  "todo": [
+    {
+      "id": "1",
+      "Name": "Durga",
+      "Hobbies": "Learning",
+      "checked": false
+    },
+    {
+      "id": "2",
+      "Name": "Preethi",
+      "Hobbies": "Drawing",
+      "checked": true
+    },
+    {
+      "id": "3",
+      "Name": "Krithiya",
+      "Hobbies": "Drawing",
+      "checked": true
+    },
+    {
+      "id": "5",
+      "Name": "Babu",
+      "Hobbies": "Swimming",
+      "checked": false
+    },
+    {
+      "id": "6",
+      "Name": "Geetha",
+      "Hobbies": "Cleaning",
+      "checked": false
+    },
+    {
+      "id": "7",
+      "Name": "Soumiya",
+      "Hobbies": "Surfing",
+      "checked": false
+    },
+    {
+      "id": "8",
+      "Name": "Raja",
+      "Hobbies": "Data Scientist",
+      "checked": false
+    }
+  ]
+}

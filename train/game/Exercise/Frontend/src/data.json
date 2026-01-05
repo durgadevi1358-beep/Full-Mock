@@ -1,0 +1,10 @@
+[
+  { "id": 1, "name": "Apple", "visible": true },
+  { "id": 2, "name": "Banana", "visible": false },
+  { "id": 3, "name": "Orange", "visible": true },
+  { "id": 4, "name": "Grapes", "visible": true }
+]
+
+
+
+

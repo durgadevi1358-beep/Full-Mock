@@ -1,0 +1,81 @@
+.container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 5px;
+    height: 100%;
+    width: 100%;
+   
+}
+.cart-container
+{
+    display: flex;
+    
+    justify-content: space-between;
+    align-items: center;
+     width: 100%;
+}
+.select{
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 10px;
+    border: 2px solid black;
+   
+}
+
+.cart{
+    font-size: 20px;
+}
+
+.rating{
+    margin-right: 10px;padding: 5px;
+    font-size: 1rem;
+
+}
+
+.receipes-Card-Container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.receipes-card{
+    width: 200px;
+    display: flex;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    flex-direction: column;
+   
+    align-items: center;
+    padding: 10px;
+    box-shadow:2px 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.receipes-card img{
+    width: 100%;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+.receipes-card p{
+    font-size: 1rem;
+    margin: 5px 0;
+}
+
+button{
+    background-color: green;
+    cursor: pointer;
+    padding: 12px;
+    color: white;
+    border-radius: 10px;
+    border: none;
+    margin: 5px 0;
+}
+button:hover{
+    background-color: rgb(15, 218, 15);
+}

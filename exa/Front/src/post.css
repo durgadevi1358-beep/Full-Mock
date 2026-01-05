@@ -1,0 +1,30 @@
+
+.card-container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.postCard{
+    
+    padding: 10px;
+    width: 450px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background-color: #ececec;
+}
+
+.postCard h4{
+font-size: 18px;
+}
+
+.tags{
+    display: flex ;
+    gap: 5px;
+    color:blue;
+}
+
+.views{
+    color: grey;
+}
+

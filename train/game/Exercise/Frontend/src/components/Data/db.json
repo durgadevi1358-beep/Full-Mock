@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "DURGA DEVI",
+      "prof": "SDE",
+      "checked": true
+    },
+    {
+      "id": "2",
+      "name": "BABU",
+      "prof": "manager",
+      "checked": true
+    }
+  ]
+}
